@@ -3507,5 +3507,38 @@
     "number_of_players": 59,
     "tournament_name": "NexT FullChess Series 26-2 T10 Arena",
     "circuito": null
+  },
+  {
+    "tournament_id": "3SpKhoFM",
+    "tournament_start_datetime": "2026-11-06T21:30:00+00:00",
+    "tournament_system": "arena",
+    "tournament_time_control": "blitz",
+    "tournament_variant": "standard",
+    "tournament_rated": 1,
+    "number_of_players": 54,
+    "tournament_name": "NexT FullChess Series 26-2 T11 Arena",
+    "circuito": null
+  },
+  {
+    "tournament_id": "Ryo3CqWU",
+    "tournament_start_datetime": "2026-11-13T21:30:00+00:00",
+    "tournament_system": "arena",
+    "tournament_time_control": "chess960",
+    "tournament_variant": "chess960",
+    "tournament_rated": 1,
+    "number_of_players": 50,
+    "tournament_name": "NexT FullChess Series 26-2 T12 Arena",
+    "circuito": null
+  },
+  {
+    "tournament_id": "t4Wpwbi6",
+    "tournament_start_datetime": "2026-11-27T21:30:00+00:00",
+    "tournament_system": "swiss",
+    "tournament_time_control": "blitz",
+    "tournament_variant": "standard",
+    "tournament_rated": 1,
+    "number_of_players": 40,
+    "tournament_name": "NexT Chess Open 2026-2",
+    "circuito": null
   }
 ]
