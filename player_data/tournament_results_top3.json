@@ -2016,6 +2016,30 @@
     "performance_rating": 2397
   },
   {
+    "tournament_id": "EHCrnbAj",
+    "user_id_lichess": "the-chemist",
+    "final_rank": 1,
+    "final_score": null,
+    "rating_at_start": 2098,
+    "performance_rating": 2157
+  },
+  {
+    "tournament_id": "EHCrnbAj",
+    "user_id_lichess": "dudinha_cwb",
+    "final_rank": 2,
+    "final_score": null,
+    "rating_at_start": 1968,
+    "performance_rating": 2063
+  },
+  {
+    "tournament_id": "EHCrnbAj",
+    "user_id_lichess": "vonwerlich",
+    "final_rank": 3,
+    "final_score": null,
+    "rating_at_start": 2148,
+    "performance_rating": 2121
+  },
+  {
     "tournament_id": "EYLoOluN",
     "user_id_lichess": "vonwerlich",
     "final_rank": 1,
